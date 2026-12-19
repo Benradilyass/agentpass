@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# AgentPass
+.env
+*.db
+.streamlit/secrets.toml
+.venv/
