@@ -31,7 +31,7 @@ AgentPass does **not** stop an agent from being fooled. It limits what a fooled 
    - Type your own tasks, change the allowed actions and repositories, or click Revoke.
 
 > The hosted demo shares one database between all visitors. Click **Reset demo data** to restore it.
-
+ 
 ## Run locally
     git clone https://github.com/Benradilyass/agentpass.git
     cd agentpass
